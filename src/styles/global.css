@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", sans-serif;
+  --font-serif-editorial: "Instrument Serif", Georgia, serif;
+  --font-sans: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-obsidian: #070709;
+  --color-charcoal: #0e0f13;
+  --color-slate-surface: #14161c;
+  --color-bone: #f2f0ea;
+  --color-ash: #9b9991;
+  --color-acid: #c8ff2e;
+  --color-cobalt: #3b82f6;
+}
+
+@layer base {
+  :root {
+    --bg-primary: #070709;
+    --bg-elevated: #0e0f13;
+    --text-primary: #f2f0ea;
+    --text-muted: #9b9991;
+    --accent-acid: #c8ff2e;
+    --accent-cobalt: #3b82f6;
+    --border-hairline: rgba(242, 240, 234, 0.11);
+    --border-strong: rgba(242, 240, 234, 0.24);
+  }
+
+  html {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    overflow-x: clip;
+    min-height: 100vh;
+  }
+
+  /* Hide native cursor only when custom cursor is active on fine-pointer desktops */
+  @media (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    body.has-custom-cursor,
+    body.has-custom-cursor a,
+    body.has-custom-cursor button,
+    body.has-custom-cursor [role="button"] {
+      cursor: none;
+    }
+  }
+}
+
+/* Custom subtle editorial scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070709;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(242, 240, 234, 0.18);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c8ff2e;
+}
+
+/* Architectural Swiss grid lines */
+.editorial-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(242, 240, 234, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(242, 240, 234, 0.035) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+/* Marquee / Infinite Scroll keyframes */
+@keyframes marquee-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee-left {
+  animation: marquee-left var(--marquee-duration, 32s) linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marquee-right var(--marquee-duration, 32s) linear infinite;
+}
+
+.marquee-pause-on-hover:hover .animate-marquee-left,
+.marquee-pause-on-hover:hover .animate-marquee-right {
+  animation-play-state: paused;
+}
+
+/* Split text line mask */
+.split-line-mask {
+  overflow: hidden;
+  display: inline-block;
+  vertical-align: bottom;
+}
+
+/* Brutalist focus ring for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid #c8ff2e;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-left,
+  .animate-marquee-right {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" fill="none">
+  <rect width="1200" height="840" fill="#0B0D13"/>
+  <rect x="32" y="32" width="1136" height="776" stroke="#F2F0EA" stroke-opacity="0.16" stroke-width="1.5"/>
+  <path d="M48 210 H1152 M48 640 H1152 M360 32 V808" stroke="#F2F0EA" stroke-opacity="0.1"/>
+  <rect x="84" y="256" width="212" height="212" stroke="#3B82F6" stroke-width="1.5" fill="#3B82F6" fill-opacity="0.06"/>
+  <rect x="116" y="288" width="148" height="148" stroke="#C8FF2E" stroke-width="1.5" transform="rotate(15 190 362)"/>
+  <circle cx="190" cy="362" r="24" fill="#C8FF2E"/>
+  <text x="84" y="118" fill="#3B82F6" font-family="monospace" font-size="18" letter-spacing="4">CREDENTIAL PLATE // 02-UX</text>
+  <text x="410" y="118" fill="#9B9991" font-family="monospace" font-size="16" letter-spacing="3">INTERACTION &amp; VISUAL SYSTEMS</text>
+  <text x="410" y="295" fill="#9B9991" font-family="monospace" font-size="16" letter-spacing="3">RECIPIENT</text>
+  <text x="410" y="346" fill="#F2F0EA" font-family="sans-serif" font-size="36" font-weight="700">RASENDRYA FAWWAZ B. W.</text>
+  <text x="410" y="432" fill="#F2F0EA" font-family="sans-serif" font-size="48" font-weight="800">UI/UX DESIGN</text>
+  <text x="410" y="490" fill="#3B82F6" font-family="sans-serif" font-size="44" font-weight="700">SYSTEMS &amp; TYPOGRAPHY</text>
+  <text x="410" y="556" fill="#9B9991" font-family="sans-serif" font-size="21">Design Tokens · Editorial Grids · Prototyping · Usability Studies</text>
+  <text x="84" y="732" fill="#F2F0EA" font-family="monospace" font-size="17">ISSUER: GOOGLE UX DESIGN CERTIFICATE [PLACEHOLDER]</text>
+  <text x="1116" y="732" text-anchor="end" fill="#3B82F6" font-family="monospace" font-size="17">ID: RFBW-UX-2024-08</text>
+</svg>

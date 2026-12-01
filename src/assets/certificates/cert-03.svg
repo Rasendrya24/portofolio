@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" fill="none">
+  <rect width="1200" height="840" fill="#0E0E10"/>
+  <rect x="32" y="32" width="1136" height="776" stroke="#C8FF2E" stroke-opacity="0.35" stroke-width="1.5"/>
+  <g stroke="#F2F0EA" stroke-opacity="0.08">
+    <line x1="160" y1="32" x2="160" y2="808"/>
+    <line x1="320" y1="32" x2="320" y2="808"/>
+    <line x1="480" y1="32" x2="480" y2="808"/>
+    <line x1="640" y1="32" x2="640" y2="808"/>
+    <line x1="800" y1="32" x2="800" y2="808"/>
+    <line x1="960" y1="32" x2="960" y2="808"/>
+  </g>
+  <path d="M84 560 C 260 360, 460 620, 660 400 C 820 220, 960 360, 1116 240" stroke="#C8FF2E" stroke-width="3" fill="none"/>
+  <path d="M84 590 C 260 390, 460 650, 660 430 C 820 250, 960 390, 1116 270" stroke="#F2F0EA" stroke-opacity="0.3" stroke-width="1.2" fill="none"/>
+  <text x="84" y="114" fill="#C8FF2E" font-family="monospace" font-size="18" letter-spacing="4">CREDENTIAL PLATE // 03-GL</text>
+  <text x="1116" y="114" text-anchor="end" fill="#9B9991" font-family="monospace" font-size="16" letter-spacing="3">CREATIVE CODING LAB</text>
+  <text x="84" y="236" fill="#9B9991" font-family="monospace" font-size="16" letter-spacing="3">CERTIFICATE OF COMPLETION</text>
+  <text x="84" y="302" fill="#F2F0EA" font-family="sans-serif" font-size="48" font-weight="800">CREATIVE CODING &amp;</text>
+  <text x="84" y="362" fill="#C8FF2E" font-family="sans-serif" font-size="48" font-weight="800">INTERACTIVE GRAPHICS</text>
+  <text x="84" y="424" fill="#F2F0EA" font-family="sans-serif" font-size="28" font-weight="500">Rasendrya Fawwaz Besar Widiyanto</text>
+  <text x="84" y="732" fill="#F2F0EA" font-family="monospace" font-size="17">ISSUER: INTERACTIVE MOTION INSTITUTE [PLACEHOLDER]</text>
+  <text x="1116" y="732" text-anchor="end" fill="#C8FF2E" font-family="monospace" font-size="17">ID: RFBW-CC-2024-11</text>
+</svg>
