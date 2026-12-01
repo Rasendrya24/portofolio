@@ -395,7 +395,7 @@ export const portfolioData = {
     headline: "Let's build something unforgettable.",
     subcopy:
       'Open to creative engineering roles, interactive product launches, design-system partnerships, and experimental digital commissions.',
-    email: 'hello@rasendrya.dev',
+    email: 'besarwidi24@gmail.com',
     socials: [
       {
         label: 'GitHub',

@@ -78,7 +78,7 @@ export default function Contact() {
     if (!isServiceConfigured) {
       setStatus({
         type: 'unconfigured',
-        text: 'Live form delivery is awaiting your Formspree endpoint or EmailJS keys in src/data/portfolioData.js. Use the direct email client button below to send right away.',
+        text: `Live form delivery is awaiting your Formspree endpoint or EmailJS keys in src/data/portfolioData.js. Use the button below to send directly to ${contact.email}.`,
       })
       return
     }
@@ -94,7 +94,11 @@ export default function Contact() {
             'Content-Type': 'application/json',
             Accept: 'application/json',
           },
-          body: JSON.stringify(form),
+          body: JSON.stringify({
+            ...form,
+            _replyto: form.email,
+            to_email: contact.email,
+          }),
         })
         if (!res.ok) throw new Error('Formspree delivery failed.')
       } else if (hasEmailJs) {
@@ -107,6 +111,7 @@ export default function Contact() {
             template_id: templateId,
             user_id: publicKey,
             template_params: {
+              to_email: contact.email,
               from_name: form.name,
               from_email: form.email,
               subject: form.subject,
@@ -340,7 +345,7 @@ export default function Contact() {
                       className="inline-flex w-fit items-center gap-2 border border-[#c8ff2e] bg-[#c8ff2e] px-3.5 py-2 font-mono text-[11px] font-semibold tracking-[0.14em] text-[#070709] uppercase"
                     >
                       <Mail className="h-3.5 w-3.5" />
-                      <span>Open in Email Client</span>
+                      <span>Send to {contact.email}</span>
                     </a>
                   )}
                 </div>
