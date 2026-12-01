@@ -76,10 +76,12 @@ export default function Contact() {
     }
 
     if (!isServiceConfigured) {
+      const mailtoHref = buildMailtoHref()
       setStatus({
         type: 'unconfigured',
-        text: `Live form delivery is awaiting your Formspree endpoint or EmailJS keys in src/data/portfolioData.js. Use the button below to send directly to ${contact.email}.`,
+        text: `Opening your email client to send to ${contact.email}. If it did not open automatically, click the button below (or configure Formspree/EmailJS in src/data/portfolioData.js).`,
       })
+      window.location.href = mailtoHref
       return
     }
 
@@ -241,7 +243,7 @@ export default function Contact() {
                   TRANSMIT MESSAGE
                 </span>
                 <span className="font-mono text-[11px] tracking-wider text-[#9b9991] uppercase">
-                  {isServiceConfigured ? 'LIVE ENDPOINT CONNECTED' : 'PREVIEW MODE // READY FOR FORMSPREE OR EMAILJS'}
+                  {isServiceConfigured ? 'LIVE ENDPOINT CONNECTED' : `MAILTO // ${contact.email}`}
                 </span>
               </div>
 
