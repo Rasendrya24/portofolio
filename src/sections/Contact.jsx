@@ -13,6 +13,8 @@ import Magnet from '../components/reactbits/Magnet'
 import AnimatedContent from '../components/reactbits/AnimatedContent'
 import { portfolioData } from '../data/portfolioData'
 
+dflrknlrknbrlw009320423//.,
+
 const INITIAL_FORM = {
   name: '',
   email: '',
