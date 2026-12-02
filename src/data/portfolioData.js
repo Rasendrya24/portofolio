@@ -443,7 +443,7 @@ export const portfolioData = {
       },
       {
         label: 'Instagram',
-        handle: '@rsndrya__',
+        handle: '@rsndrya___',
         url: 'https://www.instagram.com/rsndrya____?fqnt=emhrY3F5bTl2Y3Fo',
       },
       {
